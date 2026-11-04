@@ -1,0 +1,22 @@
+{
+  "name": "lab-jev-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "probar-jev": "node scripts/probar-jev.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.15",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
